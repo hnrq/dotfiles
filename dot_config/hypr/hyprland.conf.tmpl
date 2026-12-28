@@ -18,12 +18,25 @@ windowrule {
   match:class = ^(com\.mitchellh\.ghostty|ghostty|footclient)$
 }
 
+{{ if eq (.system.terminal | default "ghostty") "footclient" }}
+# Single-monitor profile: all 8 desktops on the built-in display
+workspace = 1, monitor:LVDS-1, persistent:true, default:true
+workspace = 2, monitor:LVDS-1, persistent:true
+workspace = 3, monitor:LVDS-1, persistent:true
+workspace = 4, monitor:LVDS-1, persistent:true
+workspace = 5, monitor:LVDS-1, persistent:true
+workspace = 6, monitor:LVDS-1, persistent:true
+workspace = 7, monitor:LVDS-1, persistent:true
+workspace = 8, monitor:LVDS-1, persistent:true
+{{ else }}
+# Dual-monitor profile
 workspace = 1, monitor:DP-1, persistent:true, default:true
 workspace = 2, monitor:DP-1, persistent:true
 workspace = 3, monitor:DP-1, persistent:true
 workspace = 4, monitor:DP-2, persistent:true
 workspace = 5, monitor:DP-2, persistent:true
 workspace = 6, monitor:DP-2, persistent:true
+{{ end }}
 
 # Autostart
 exec-once = ${HOME}/.config/hypr/autostart &

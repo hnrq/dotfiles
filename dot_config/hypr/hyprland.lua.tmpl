@@ -36,12 +36,25 @@ hl.window_rule({
 })
 
 -- Workspaces
+{{ if eq (.system.terminal | default "ghostty") "footclient" }}
+-- Single-monitor profile: all 8 desktops on the built-in display
+hl.workspace_rule({ workspace = "1", monitor = "LVDS-1", persistent = true, default = true })
+hl.workspace_rule({ workspace = "2", monitor = "LVDS-1", persistent = true })
+hl.workspace_rule({ workspace = "3", monitor = "LVDS-1", persistent = true })
+hl.workspace_rule({ workspace = "4", monitor = "LVDS-1", persistent = true })
+hl.workspace_rule({ workspace = "5", monitor = "LVDS-1", persistent = true })
+hl.workspace_rule({ workspace = "6", monitor = "LVDS-1", persistent = true })
+hl.workspace_rule({ workspace = "7", monitor = "LVDS-1", persistent = true })
+hl.workspace_rule({ workspace = "8", monitor = "LVDS-1", persistent = true })
+{{ else }}
+-- Dual-monitor profile
 hl.workspace_rule({ workspace = "1", monitor = "DP-1", persistent = true, default = true })
 hl.workspace_rule({ workspace = "2", monitor = "DP-1", persistent = true })
 hl.workspace_rule({ workspace = "3", monitor = "DP-1", persistent = true })
 hl.workspace_rule({ workspace = "4", monitor = "DP-2", persistent = true })
 hl.workspace_rule({ workspace = "5", monitor = "DP-2", persistent = true })
 hl.workspace_rule({ workspace = "6", monitor = "DP-2", persistent = true })
+{{ end }}
 
 -- Autostart
 hl.on("hyprland.start", function()
