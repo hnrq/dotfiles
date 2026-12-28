@@ -8,6 +8,19 @@ To install those dotfiles, run the following command:
 sh -c "$(curl -fsLS git.io/chezmoi)" -- init --apply hnrq
 ```
 
+## Profiles
+Machine-specific behaviour is selected by `data.system.profile` in
+`~/.config/chezmoi/chezmoi.toml`:
+
+- `default`: Ghostty terminal and dual-monitor Hyprland workspaces (`DP-1`/`DP-2`).
+- `acer`: `footclient` terminal and eight persistent Hyprland workspaces on `LVDS-1`.
+
+To switch profiles, edit `profile` in `~/.config/chezmoi/chezmoi.toml` and apply:
+```sh
+chezmoi apply
+```
+`chezmoi init` also prompts for the profile when regenerating the config from `.chezmoi.toml.tmpl`.
+
 ![](Pictures/desktop_preview.png)
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀

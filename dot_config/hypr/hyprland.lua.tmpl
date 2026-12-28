@@ -1,8 +1,12 @@
+{{- $terminal := "ghostty" -}}
+{{- if eq (.system.profile | default "default") "acer" -}}
+{{- $terminal = "footclient" -}}
+{{- end -}}
 -- Hyprland Lua Configuration
 -- Migrated to Lua syntax (hyprland.lua) for Hyprland 0.55+ / 0.57 compatibility
 
--- Terminal emulator (configured by chezmoi)
-local terminal = "{{ .system.terminal | default "ghostty" }}"
+-- Terminal emulator (configured by chezmoi profile)
+local terminal = "{{ $terminal }}"
 
 -- Colors
 local colors = require("themes.colors")
@@ -36,8 +40,8 @@ hl.window_rule({
 })
 
 -- Workspaces
-{{ if eq (.system.terminal | default "ghostty") "footclient" }}
--- Single-monitor profile: all 8 desktops on the built-in display
+{{ if eq (.system.profile | default "default") "acer" }}
+-- Acer profile: all 8 desktops on the built-in display
 hl.workspace_rule({ workspace = "1", monitor = "LVDS-1", persistent = true, default = true })
 hl.workspace_rule({ workspace = "2", monitor = "LVDS-1", persistent = true })
 hl.workspace_rule({ workspace = "3", monitor = "LVDS-1", persistent = true })
@@ -47,7 +51,7 @@ hl.workspace_rule({ workspace = "6", monitor = "LVDS-1", persistent = true })
 hl.workspace_rule({ workspace = "7", monitor = "LVDS-1", persistent = true })
 hl.workspace_rule({ workspace = "8", monitor = "LVDS-1", persistent = true })
 {{ else }}
--- Dual-monitor profile
+-- Default profile: dual monitor
 hl.workspace_rule({ workspace = "1", monitor = "DP-1", persistent = true, default = true })
 hl.workspace_rule({ workspace = "2", monitor = "DP-1", persistent = true })
 hl.workspace_rule({ workspace = "3", monitor = "DP-1", persistent = true })

@@ -32,7 +32,7 @@ args="$args --sound-alsa"
 args="$args --sound-pulse"
 {{ end }}
 
-{{ if eq (.system.terminal | default "ghostty") "footclient" }}
+{{ if eq (.system.profile | default "default") "acer" }}
 args="$args --terminal-footclient"
 {{ else }}
 args="$args --terminal-ghostty"

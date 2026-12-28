@@ -1,3 +1,7 @@
+{{- $terminal := "ghostty" -}}
+{{- if eq (.system.profile | default "default") "acer" -}}
+{{- $terminal = "footclient" -}}
+{{- end -}}
 source = ~/.config/hypr/themes/colors.conf
 # Monitors
 monitor=,preferred,auto,1
@@ -18,8 +22,8 @@ windowrule {
   match:class = ^(com\.mitchellh\.ghostty|ghostty|footclient)$
 }
 
-{{ if eq (.system.terminal | default "ghostty") "footclient" }}
-# Single-monitor profile: all 8 desktops on the built-in display
+{{ if eq (.system.profile | default "default") "acer" }}
+# Acer profile: all 8 desktops on the built-in display
 workspace = 1, monitor:LVDS-1, persistent:true, default:true
 workspace = 2, monitor:LVDS-1, persistent:true
 workspace = 3, monitor:LVDS-1, persistent:true
@@ -29,7 +33,7 @@ workspace = 6, monitor:LVDS-1, persistent:true
 workspace = 7, monitor:LVDS-1, persistent:true
 workspace = 8, monitor:LVDS-1, persistent:true
 {{ else }}
-# Dual-monitor profile
+# Default profile: dual monitor
 workspace = 1, monitor:DP-1, persistent:true, default:true
 workspace = 2, monitor:DP-1, persistent:true
 workspace = 3, monitor:DP-1, persistent:true
@@ -154,11 +158,11 @@ bind = SUPER_CONTROL, down, resizeactive, 0 20
 bind = SUPER, space, exec, rofi -show drun
 
 # Terminal
-bind = SUPER_SHIFT, Return, exec, {{ .system.terminal | default "ghostty" }}
-bind = SUPER, Z, exec, {{ .system.terminal | default "ghostty" }}
+bind = SUPER_SHIFT, Return, exec, {{ $terminal }}
+bind = SUPER, Z, exec, {{ $terminal }}
 
 # Ranger
-bind = SUPER, E, exec, {{ .system.terminal | default "ghostty" }} -e ranger
+bind = SUPER, E, exec, {{ $terminal }} -e ranger
 
 # Media keys
 binde = , XF86AudioRaiseVolume, exec, amixer set 'Master' 1%+ unmute
