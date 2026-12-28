@@ -1,6 +1,9 @@
 -- Hyprland Lua Configuration
 -- Migrated to Lua syntax (hyprland.lua) for Hyprland 0.55+ / 0.57 compatibility
 
+-- Terminal emulator (configured by chezmoi)
+local terminal = "{{ .system.terminal | default "ghostty" }}"
+
 -- Colors
 local colors = require("themes.colors")
 
@@ -26,8 +29,8 @@ hl.window_rule({
 })
 
 hl.window_rule({
-    name    = "ghostty_opaque",
-    match   = { class = "^(com\\.mitchellh\\.ghostty|ghostty)$" },
+    name    = "terminal_opaque",
+    match   = { class = "^(com\\.mitchellh\\.ghostty|ghostty|footclient)$" },
     opaque  = true,
     opacity = "1.0 override 1.0 override",
 })
@@ -168,9 +171,9 @@ hl.bind(mainMod .. " + CONTROL + down",  hl.dsp.window.resize({ x = 0, y = 20, r
 
 -- Applications
 hl.bind(mainMod .. " + space",          hl.dsp.exec_cmd("rofi -show drun"))
-hl.bind(mainMod .. " + SHIFT + Return", hl.dsp.exec_cmd("ghostty"))
-hl.bind(mainMod .. " + Z",              hl.dsp.exec_cmd("ghostty"))
-hl.bind(mainMod .. " + E",              hl.dsp.exec_cmd("ghostty -e ranger"))
+hl.bind(mainMod .. " + SHIFT + Return", hl.dsp.exec_cmd(terminal))
+hl.bind(mainMod .. " + Z",              hl.dsp.exec_cmd(terminal))
+hl.bind(mainMod .. " + E",              hl.dsp.exec_cmd(terminal .. " -e ranger"))
 
 -- Media keys
 hl.bind("XF86AudioRaiseVolume",  hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ 0 && wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 1%+"), { locked = true, repeating = true })

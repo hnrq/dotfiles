@@ -23,13 +23,18 @@ build() {
 }
 
 install_deps() {
-  pkgs="gnupg pass base-devel ghostty
+  pkgs="gnupg pass base-devel
     imagemagick rofi ranger unzip ffmpegthumbnailer tmux
     networkmanager network-manager-applet nodejs iwd swww
     fcitx5 fcitx5-gtk fcitx5-chinese-addons hyprlock
     fcitx5-pinyin-zhwiki fcitx5-qt fcitx5-configtool hyprland
     waybar gamemode grim slurp wl-clipboard mako inotify-tools
     pipewire lib32-pipewire wireplumber pipewire-pulseaudio"
+  if [ "$TERMINAL" = "footclient" ]; then
+    pkgs="$pkgs foot"
+  else
+    pkgs="$pkgs ghostty"
+  fi
 }
 
 install_extra_deps() {
@@ -49,6 +54,8 @@ usage() {
   echo " --sound-alsa   Install deps for ALSA"
   echo " --extra-deps   Install other dependencies"
   echo " --nvim          Install deps for neovim"
+  echo " --terminal-ghostty    Install ghostty terminal (default)"
+  echo " --terminal-footclient Install foot/footclient terminal"
 }
 
 ## CLI options
@@ -57,6 +64,7 @@ PULSE=false
 ALSA=false
 EXTRA=false
 NVIM=false
+TERMINAL="ghostty"
 
 if [ "$#" -eq 0 ] ; then usage ; exit 1 ; fi
 
@@ -67,6 +75,8 @@ while [ "$#" -gt 0 ] ; do
     --sound-alsa) ALSA=true ;;
     --extra-deps) EXTRA=true ;;
     --nvim) NVIM=true ;;
+    --terminal-ghostty) TERMINAL="ghostty" ;;
+    --terminal-footclient) TERMINAL="footclient" ;;
     *) usage; exit 1 ;;
   esac
   shift

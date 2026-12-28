@@ -20,7 +20,7 @@ bye() {
 msg "Execute $0..."
 
 if hash systemctl 2>/dev/null ; then
-  services=""
+  services="{{ if eq (.system.terminal | default "ghostty") "footclient" }}foot-server.socket{{ end }}"
   systemctl="systemctl --user"
 
   for service in $services ; do

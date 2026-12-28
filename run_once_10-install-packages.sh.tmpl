@@ -32,6 +32,12 @@ args="$args --sound-alsa"
 args="$args --sound-pulse"
 {{ end }}
 
+{{ if eq (.system.terminal | default "ghostty") "footclient" }}
+args="$args --terminal-footclient"
+{{ else }}
+args="$args --terminal-ghostty"
+{{ end }}
+
 args="$args --extra-deps"
 
 if hash emerge 2>/dev/null ; then
