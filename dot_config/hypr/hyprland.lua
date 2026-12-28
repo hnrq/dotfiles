@@ -25,6 +25,13 @@ hl.window_rule({
     no_blur = true,
 })
 
+hl.window_rule({
+    name    = "ghostty_opaque",
+    match   = { class = "^(com\\.mitchellh\\.ghostty|ghostty)$" },
+    opaque  = true,
+    opacity = "1.0 override 1.0 override",
+})
+
 -- Workspaces
 hl.workspace_rule({ workspace = "1", monitor = "DP-1", persistent = true, default = true })
 hl.workspace_rule({ workspace = "2", monitor = "DP-1", persistent = true })
@@ -69,7 +76,7 @@ hl.config({
     decoration = {
         rounding           = 0,
         active_opacity     = 1.0,
-        inactive_opacity   = 0.8,
+        inactive_opacity   = 1.0,
         fullscreen_opacity = 1.0,
 
         blur = {
@@ -121,10 +128,13 @@ local mainMod = "SUPER"
 hl.bind(mainMod .. " + SHIFT + Q", hl.dsp.exit())
 
 -- Screenshots
-hl.bind("Print",                   hl.dsp.exec_cmd("grim ~/Pictures/$(date +%s).png"))
-hl.bind("SHIFT + Print",           hl.dsp.exec_cmd('grim -g "$(slurp)" ~/Pictures/$(date +%s).png'))
-hl.bind("CONTROL + SHIFT + Print", hl.dsp.exec_cmd('grim -g "$(slurp)" - | wl-copy'))
-hl.bind("CONTROL + Print",         hl.dsp.exec_cmd("grim - | wl-copy"))
+-- OSX style: Cmd+Shift+4 (SUPER+SHIFT+4) save to file, Cmd+Shift+Ctrl+4 (SUPER+CONTROL+SHIFT+4) to clipboard
+hl.bind(mainMod .. " + SHIFT + 4",           hl.dsp.exec_cmd('grim -g "$(slurp)" ~/Pictures/$(date +%s).png'))
+hl.bind(mainMod .. " + CONTROL + SHIFT + 4", hl.dsp.exec_cmd('grim -g "$(slurp)" - | wl-copy'))
+hl.bind("Print",                             hl.dsp.exec_cmd("grim ~/Pictures/$(date +%s).png"))
+hl.bind("SHIFT + Print",                     hl.dsp.exec_cmd('grim -g "$(slurp)" ~/Pictures/$(date +%s).png'))
+hl.bind("CONTROL + SHIFT + Print",           hl.dsp.exec_cmd('grim -g "$(slurp)" - | wl-copy'))
+hl.bind("CONTROL + Print",                   hl.dsp.exec_cmd("grim - | wl-copy"))
 
 -- Window Controls
 hl.bind(mainMod .. " + X", hl.dsp.window.close())

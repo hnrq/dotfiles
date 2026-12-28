@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "shadcn": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "shadcn@latest",
+        "mcp"
+      ]
+    },
+    "linear": {
+      "url": "https://mcp.linear.app/mcp"
+    },
+    "context-mode": {
+      "command": "node",
+      "args": [
+        "/home/dalborga/.gemini/config/plugins/context-mode/plugins/claude-code/server.mjs",
+        "--agent",
+        "pi"
+      ]
+    },
+    "radius": {
+      "url": "https://radius.pi.dev/mcp",
+      "auth": {
+        "provider": "radius"
+      }
+    }
+  }
+}

@@ -58,6 +58,11 @@ Description="Keyboard - Ucraniano - Ucraniano (Windows)"
 Language=uk
 Label="ua (winkeys)"
 
+[keyboard-ua-winkeysenhanced]
+Description="Keyboard - Ucraniano - Ucraniano (Windows melhorado)"
+Language=uk
+Label="ua (winkeysenhanced)"
+
 [keyboard-ua-macOS]
 Description="Keyboard - Ucraniano - Ucraniano (macOS)"
 Language=uk
@@ -108,6 +113,11 @@ Description="Keyboard - Tailandês - Tailandês (Pattachote)"
 Language=th
 Label="th (pat)"
 
+[keyboard-th-mnc]
+Description="Keyboard - Tailandês - Thai (Manoonchai)"
+Language=th
+Label="th (mnc)"
+
 [keyboard-tz]
 Description="Keyboard - Suaíli (Tanzânia)"
 Language=sw
@@ -144,7 +154,7 @@ Language=sk
 Label=sk
 
 [keyboard-sk-bksl]
-Description="Keyboard - Eslovaco - Slovak (extra backslash)"
+Description="Keyboard - Eslovaco - Eslovaco (barra invertida adicional)"
 Language=sk
 Label="sk (bksl)"
 
@@ -154,7 +164,7 @@ Language=sk
 Label="sk (qwerty)"
 
 [keyboard-sk-qwerty_bksl]
-Description="Keyboard - Eslovaco - Slovak (QWERTY, extra backslash)"
+Description="Keyboard - Eslovaco - Eslovaco (QWERTY, barra invertida adicional)"
 Language=sk
 Label="sk (qwerty_bksl)"
 
@@ -204,12 +214,12 @@ Language=ru
 Label="ru (typewriter)"
 
 [keyboard-ru-ruchey_ru]
-Description="Keyboard - Russo - Russian (engineering, RU)"
+Description="Keyboard - Russo - Russo (engenharia, RU)"
 Language=ru
 Label="ru (ruchey_ru)"
 
 [keyboard-ru-ruchey_en]
-Description="Keyboard - Russo - Russian (engineering, EN)"
+Description="Keyboard - Russo - Russo (engenharia, EN)"
 Language=ru
 Label="en (ruchey_en)"
 
@@ -234,7 +244,7 @@ Language=ru
 Label="ru (mac)"
 
 [keyboard-ru-ab]
-Description="Keyboard - Russo - Abkhazian (Russia)"
+Description="Keyboard - Russo - Abkhaziano (Rússia)"
 Language=ab
 Label="ru (ab)"
 
@@ -304,7 +314,7 @@ Language=cu
 Label="ru (chu)"
 
 [keyboard-ru-ruu]
-Description="Keyboard - Russo - Russian (plus Ukrainian and Belarusian letters)"
+Description="Keyboard - Russo - Russo (com teclas da Ucrânia e Bielorrússia)"
 Language=ru
 Label="ru (ruu)"
 
@@ -314,7 +324,7 @@ Language=ru
 Label="ru (rulemak)"
 
 [keyboard-ru-phonetic_mac]
-Description="Keyboard - Russo - Russian (phonetic, Macintosh)"
+Description="Keyboard - Russo - Russo (fonético, Macintosh)"
 Language=ru
 Label="ru (phonetic_mac)"
 
@@ -344,32 +354,32 @@ Language=ru
 Label="ru (prxn)"
 
 [keyboard-ru-winkeys-p]
-Description="Keyboard - Russo - Russian (Programmer)"
+Description="Keyboard - Russo - Russo (Programador)"
 Language=ru
 Label=winkeys-p
 
 [keyboard-ru-typo]
-Description="Keyboard - Russo - Russian (plus typographic symbols)"
+Description="Keyboard - Russo - Russo (com símbolos tipográficos)"
 Language=ru
 Label="ru (typo)"
 
 [keyboard-ru-rtu]
-Description="Keyboard - Russo - Russian (plus Tatar letters)"
+Description="Keyboard - Russo - Russo (com teclas Tatar)"
 Language=ru
 Label="ru (rtu)"
 
 [keyboard-ru-diktor]
-Description="Keyboard - Russo - Russian (Diktor)"
+Description="Keyboard - Russo - Russo (Diktor)"
 Language=ru
 Label=diktor
 
 [keyboard-ru-ruintl_ru]
-Description="Keyboard - Russo - Russian (international, RU)"
+Description="Keyboard - Russo - Russo (internacional, RU)"
 Language=ru
 Label="ru (ruintl_ru)"
 
 [keyboard-ru-ruintl_en]
-Description="Keyboard - Russo - Russian (international, EN)"
+Description="Keyboard - Russo - Russo (internacional, EN)"
 Language=en
 Label="en (ruintl_en)"
 
@@ -403,13 +413,18 @@ Description="Keyboard - Português (Brasil) - Português (Brasil, ThinkPad da IB
 Language=pt
 Label="br (thinkpad)"
 
+[keyboard-br-thinkpad_nodeadkeys]
+Description="Keyboard - Português (Brasil) - Português (Brasil, IBM/Lenovo ThinkPad, sem teclas mortas)"
+Language=pt
+Label="br (thinkpad_nodeadkeys)"
+
 [keyboard-br-nativo-epo]
 Description="Keyboard - Português (Brasil) - Esperanto (Brasil, nativo)"
 Language=eo
 Label="br (nativo-epo)"
 
 [keyboard-br-rus]
-Description="Keyboard - Português (Brasil) - Russian (Brazil, phonetic)"
+Description="Keyboard - Português (Brasil) - Russo (Brasil, fonético)"
 Language=ru
 Label="ru (rus)"
 
@@ -514,9 +529,14 @@ Language=pl
 Label="pl (colemak_dh_ansi)"
 
 [keyboard-pl-colemak_dh]
-Description="Keyboard - Polonês - Polish (Colemak-DH ISO)"
+Description="Keyboard - Polonês - Polonês (Colemak-DH ISO)"
 Language=pl
 Label="pl (colemak_dh)"
+
+[keyboard-pl-colemak_dh_ortho]
+Description="Keyboard - Polonês - Polaco (Colemak-DH ortolinear)"
+Language=pl
+Label="pl (colemak_dh_ortho)"
 
 [keyboard-pl-sun_type6]
 Description="Keyboard - Polonês - Polonês (Sun Type 6/7)"
@@ -532,6 +552,11 @@ Label="pl (glagolica)"
 Description="Keyboard - Polonês - Polonês (canhoto)"
 Language=pl
 Label="pl (lefty)"
+
+[keyboard-pl-slaviature]
+Description="Keyboard - Polonês - Polaco (alfabeto fonético eslavo)"
+Language=pl
+Label="pl (slaviature)"
 
 [keyboard-trans]
 Description="Keyboard - Alfabeto Fonético Internacional"
@@ -554,12 +579,12 @@ Language=fa
 Label="ir (pes_keypad)"
 
 [keyboard-ir-winkeys]
-Description="Keyboard - Persa - Persian (Windows)"
+Description="Keyboard - Persa - Persa (Windows)"
 Language=fa
 Label="ir (winkeys)"
 
 [keyboard-ir-azb]
-Description="Keyboard - Persa - Azerbaijani (Iran)"
+Description="Keyboard - Persa - Azerbaijano (Irã)"
 Language=azb
 Label=azb
 
@@ -619,12 +644,12 @@ Language=no
 Label="no (colemak)"
 
 [keyboard-no-colemak_dh]
-Description="Keyboard - Norueguês - Norwegian (Colemak-DH)"
+Description="Keyboard - Norueguês - Norueguês (Colemak-DH)"
 Language=no
 Label="no (colemak_dh)"
 
 [keyboard-no-colemak_dh_wide]
-Description="Keyboard - Norueguês - Norwegian (Colemak-DH Wide)"
+Description="Keyboard - Norueguês - Norueguês (Colemak-DH amplo)"
 Language=no
 Label="no (colemak_dh_wide)"
 
@@ -669,24 +694,29 @@ Language=ne
 Label=ne
 
 [keyboard-ancient]
-Description="Keyboard - Ancient"
+Description="Keyboard - Antigo"
 Language=got
 Label=xx
 
 [keyboard-ancient-got]
-Description="Keyboard - Ancient - Gothic"
+Description="Keyboard - Antigo - Gótico"
 Language=got
 Label="ancient (got)"
 
 [keyboard-ancient-uga]
-Description="Keyboard - Ancient - Ugaritic"
+Description="Keyboard - Antigo - Ugarítico"
 Language=uga
 Label="ancient (uga)"
 
 [keyboard-ancient-ave]
-Description="Keyboard - Ancient - Avestão"
+Description="Keyboard - Antigo - Avestão"
 Language=ae
 Label="ancient (ave)"
+
+[keyboard-ancient-got-alt]
+Description="Keyboard - Antigo - Gótico (alternativo)"
+Language=got
+Label="ancient (got-alt)"
 
 [keyboard-mt]
 Description="Keyboard - Maltês"
@@ -839,7 +869,7 @@ Language=cs
 Label=cs
 
 [keyboard-cz-bksl]
-Description="Keyboard - Tcheco - Czech (extra backslash)"
+Description="Keyboard - Tcheco - Tcheco (barra invertida adicional)"
 Language=cs
 Label="cz (bksl)"
 
@@ -849,17 +879,17 @@ Language=cs
 Label="cz (qwerty)"
 
 [keyboard-cz-qwerty_bksl]
-Description="Keyboard - Tcheco - Czech (QWERTY, extra backslash)"
+Description="Keyboard - Tcheco - Tcheco (QWERTY, barra invertida adicional)"
 Language=cs
 Label="cz (qwerty_bksl)"
 
 [keyboard-cz-winkeys]
-Description="Keyboard - Tcheco - Czech (QWERTZ, Windows)"
+Description="Keyboard - Tcheco - Tcheco (QWERTZ, Windows)"
 Language=cs
 Label="cz (winkeys)"
 
 [keyboard-cz-winkeys-qwerty]
-Description="Keyboard - Tcheco - Czech (QWERTY, Windows)"
+Description="Keyboard - Tcheco - Tcheco (QWERTY, Windows)"
 Language=cs
 Label="cz (winkeys-qwerty)"
 
@@ -879,7 +909,7 @@ Language=cs
 Label="cz (dvorak-ucw)"
 
 [keyboard-cz-rus]
-Description="Keyboard - Tcheco - Russian (Czechia, phonetic)"
+Description="Keyboard - Tcheco - Russo (Tcheco, fonético)"
 Language=ru
 Label="ru (rus)"
 
@@ -904,7 +934,7 @@ Language=cs
 Label="cz (coder)"
 
 [keyboard-cz-colemak-ucw]
-Description="Keyboard - Tcheco - Czech (US, Colemak, UCW support)"
+Description="Keyboard - Tcheco - Tcheco (EUA, Colemak, suporte a UCW)"
 Language=cs
 Label="cz (colemak-ucw)"
 
@@ -914,22 +944,22 @@ Language=
 Label=brl
 
 [keyboard-brai-left_hand]
-Description="Keyboard - Braile - Braille (canhoto)"
+Description="Keyboard - Braile - Braille (uma mão, esquerda)"
 Language=
 Label="brai (left_hand)"
 
 [keyboard-brai-left_hand_invert]
-Description="Keyboard - Braile - Braille (polegar invertido canhoto)"
+Description="Keyboard - Braile - Braille (uma mão, esquerda, polegar invertido)"
 Language=
 Label="brai (left_hand_invert)"
 
 [keyboard-brai-right_hand]
-Description="Keyboard - Braile - Braille (destro)"
+Description="Keyboard - Braile - Braille (uma mão, direita)"
 Language=
 Label="brai (right_hand)"
 
 [keyboard-brai-right_hand_invert]
-Description="Keyboard - Braile - Braille (polegar invertido destro)"
+Description="Keyboard - Braile - Braille (uma mão, direita, polegar invertido)"
 Language=
 Label="brai (right_hand_invert)"
 
@@ -957,6 +987,11 @@ Label="se (us_dvorak)"
 Description="Keyboard - Sueco - Sueco (Svdvorak)"
 Language=sv
 Label="se (svdvorak)"
+
+[keyboard-se-colemak]
+Description="Keyboard - Sueco - Sueco (Colemak)"
+Language=sv
+Label="se (colemak)"
 
 [keyboard-se-mac]
 Description="Keyboard - Sueco - Sueco (Macintosh)"
@@ -994,7 +1029,7 @@ Language=sv
 Label="se (sun_type6)"
 
 [keyboard-se-ovd]
-Description="Keyboard - Sueco - Elfdalian (Sweden, with combining ogonek)"
+Description="Keyboard - Sueco - Elfdalian (Sueco, com combinação ogonek)"
 Language=ovd
 Label="se (ovd)"
 
@@ -1033,15 +1068,25 @@ Description="Keyboard - Urdu (Paquistão) - Urdu (Paquistão, NLA)"
 Language=ur
 Label="pk (urd-nla)"
 
+[keyboard-pk-pak_urdu_phonetic]
+Description="Keyboard - Urdu (Paquistão) - Urdu (Pak Urdu fonético)"
+Language=ur
+Label="pk (pak_urdu_phonetic)"
+
 [keyboard-pk-ara]
 Description="Keyboard - Urdu (Paquistão) - Árabe (Paquistão)"
 Language=ar
 Label="ar (ara)"
 
 [keyboard-pk-snd]
-Description="Keyboard - Urdu (Paquistão) - Síndi"
+Description="Keyboard - Urdu (Paquistão) - Sindhi (M.B. Sindhi)"
 Language=sd
 Label="sd (snd)"
+
+[keyboard-pk-brahui]
+Description="Keyboard - Urdu (Paquistão) - Brahui (Paquistão)"
+Language=brh
+Label="brh (brahui)"
 
 [keyboard-pk-urd-navees]
 Description="Keyboard - Urdu (Paquistão) - Urdu (Paquistão, Navees)"
@@ -1049,7 +1094,7 @@ Language=ur
 Label="pk (urd-navees)"
 
 [keyboard-au]
-Description="Keyboard - English (Australia)"
+Description="Keyboard - Inglês (Austrália)"
 Language=en
 Label=en
 
@@ -1149,12 +1194,12 @@ Language=lv
 Label="lv (fkey)"
 
 [keyboard-lv-modern]
-Description="Keyboard - Letão - Latvian (Modern Latin)"
+Description="Keyboard - Letão - Letão (Latim moderno)"
 Language=lv
 Label="lv (modern)"
 
 [keyboard-lv-modern-cyr]
-Description="Keyboard - Letão - Latvian (Modern Cyrillic)"
+Description="Keyboard - Letão - Letão (Cirílico moderno)"
 Language=lv
 Label="lv (modern-cyr)"
 
@@ -1245,12 +1290,12 @@ Label="ba (us)"
 
 [keyboard-tw]
 Description="Keyboard - Taiwanês"
-Language=
+Language=fox
 Label=zh
 
 [keyboard-tw-indigenous]
 Description="Keyboard - Taiwanês - Taiwanês (indígena)"
-Language=tay
+Language=ami
 Label="tw (indigenous)"
 
 [keyboard-tw-saisiyat]
@@ -1449,9 +1494,14 @@ Language=my
 Label=my
 
 [keyboard-mm-zawgyi]
-Description="Keyboard - Birmanês - Burmese (Zawgyi)"
+Description="Keyboard - Birmanês - Birmanês (Zawgyi)"
 Language=my
 Label="my-zwg (zawgyi)"
+
+[keyboard-mm-mara]
+Description="Keyboard - Birmanês - Mara"
+Language=mrh
+Label="mrh (mara)"
 
 [keyboard-mm-mnw]
 Description="Keyboard - Birmanês - Mon"
@@ -1544,9 +1594,14 @@ Language=be
 Label="by (intl)"
 
 [keyboard-by-phonetic]
-Description="Keyboard - Bielorrusso - Belarusian (phonetic)"
+Description="Keyboard - Bielorrusso - Bielorusso (fonético)"
 Language=be
 Label="by (phonetic)"
+
+[keyboard-by-typographic]
+Description="Keyboard - Bielorrusso - Bielorrusso (typo.)"
+Language=be
+Label="by (typographic)"
 
 [keyboard-by-ru]
 Description="Keyboard - Bielorrusso - Russo (Bielorrússia)"
@@ -1564,7 +1619,7 @@ Language=vi
 Label="vn (us)"
 
 [keyboard-vn-fr]
-Description="Keyboard - Vietnamês - Vietnamese (France)"
+Description="Keyboard - Vietnamês - Vietnamita (França)"
 Language=vi
 Label="vn (fr)"
 
@@ -1629,7 +1684,7 @@ Language=ar
 Label="ara (mac)"
 
 [keyboard-ara-mac-phonetic]
-Description="Keyboard - Árabe - Arabic (Macintosh, phonetic)"
+Description="Keyboard - Árabe - Árabe (Macintosh, fonético)"
 Language=ar
 Label="ara (mac-phonetic)"
 
@@ -1714,27 +1769,27 @@ Language=en
 Label="cm (mmuock)"
 
 [keyboard-iq]
-Description="Keyboard - Arabic (Iraq)"
+Description="Keyboard - Árabe (Iraque)"
 Language=ar
 Label=ar
 
 [keyboard-iq-ku]
-Description="Keyboard - Arabic (Iraq) - Curdo (Irã, Q latino)"
+Description="Keyboard - Árabe (Iraque) - Curdo (Irã, Q latino)"
 Language=ku
 Label=ku
 
 [keyboard-iq-ku_alt]
-Description="Keyboard - Arabic (Iraq) - Curdo (Iraque, alt-Q latino)"
+Description="Keyboard - Árabe (Iraque) - Curdo (Iraque, alt-Q latino)"
 Language=ku
 Label="ku (ku_alt)"
 
 [keyboard-iq-ku_f]
-Description="Keyboard - Arabic (Iraq) - Curdo (Iraque, F)"
+Description="Keyboard - Árabe (Iraque) - Curdo (Iraque, F)"
 Language=ku
 Label="ku (ku_f)"
 
 [keyboard-iq-ku_ara]
-Description="Keyboard - Arabic (Iraq) - Curdo (Iraque, Arábico-Latino)"
+Description="Keyboard - Árabe (Iraque) - Curdo (Iraque, Arábico-Latino)"
 Language=ku
 Label="ku (ku_ara)"
 
@@ -1793,6 +1848,16 @@ Description="Keyboard - Croata - Croata (EUA)"
 Language=hr
 Label="hr (us)"
 
+[keyboard-hr-glag]
+Description="Keyboard - Croata - Croata (Glagolítico)"
+Language=hr
+Label="hr (glag)"
+
+[keyboard-hr-glagyz]
+Description="Keyboard - Croata - Croata (Glagolítico, Zemlja e Jeru trocados)"
+Language=hr
+Label="hr (glagyz)"
+
 [keyboard-ma]
 Description="Keyboard - Árabe (Marrocos)"
 Language=ary
@@ -1800,32 +1865,32 @@ Label=ar
 
 [keyboard-ma-tifinagh]
 Description="Keyboard - Árabe (Marrocos) - Berber (Marrocos, Tifinague)"
-Language=
+Language=ber
 Label="ber (tifinagh)"
 
 [keyboard-ma-tifinagh-alt]
 Description="Keyboard - Árabe (Marrocos) - Berber (Marrocos, Tifinague alt.)"
-Language=
+Language=ber
 Label="ber (tifinagh-alt)"
 
 [keyboard-ma-tifinagh-alt-phonetic]
 Description="Keyboard - Árabe (Marrocos) - Berber (Marrocos, Tifinague fonético, alt.)"
-Language=
+Language=ber
 Label="ber (tifinagh-alt-phonetic)"
 
 [keyboard-ma-tifinagh-extended]
 Description="Keyboard - Árabe (Marrocos) - Berber (Marrocos, Tifinague estendido)"
-Language=
+Language=ber
 Label="ber (tifinagh-extended)"
 
 [keyboard-ma-tifinagh-phonetic]
 Description="Keyboard - Árabe (Marrocos) - Berber (Marrocos, Tifinague fonético)"
-Language=
+Language=ber
 Label="ber (tifinagh-phonetic)"
 
 [keyboard-ma-tifinagh-extended-phonetic]
 Description="Keyboard - Árabe (Marrocos) - Berber (Marrocos, Tifinague fonético estendido)"
-Language=
+Language=ber
 Label="ber (tifinagh-extended-phonetic)"
 
 [keyboard-ma-french]
@@ -1884,12 +1949,12 @@ Language=de
 Label="at (mac)"
 
 [keyboard-nz]
-Description="Keyboard - English (New Zealand)"
+Description="Keyboard - Inglês (Nova Zelândia)"
 Language=en
 Label=en
 
 [keyboard-nz-mao]
-Description="Keyboard - English (New Zealand) - Maori"
+Description="Keyboard - Inglês (Nova Zelândia) - Maori"
 Language=mi
 Label="mi (mao)"
 
@@ -1999,7 +2064,7 @@ Language=ro
 Label=ro
 
 [keyboard-md-gag]
-Description="Keyboard - Moldávio - Gagauz (Moldova)"
+Description="Keyboard - Moldávio - Gagauz (Moldávia)"
 Language=gag
 Label=gag
 
@@ -2029,9 +2094,14 @@ Language=en
 Label="us (altgr-intl)"
 
 [keyboard-us-mac]
-Description="Keyboard - Inglês (EUA) - Inglês (Macintosh)"
+Description="Keyboard - Inglês (EUA) - Inglês (Macintosh, ABC, ANSI)"
 Language=en
 Label="us (mac)"
+
+[keyboard-us-mac-iso]
+Description="Keyboard - Inglês (EUA) - Inglês (Macintosh, ABC, ISO)"
+Language=en
+Label="us (mac-iso)"
 
 [keyboard-us-colemak]
 Description="Keyboard - Inglês (EUA) - Inglês (Colemak)"
@@ -2044,12 +2114,12 @@ Language=en
 Label="us (colemak_dh)"
 
 [keyboard-us-colemak_dh_wide]
-Description="Keyboard - Inglês (EUA) - English (Colemak-DH Wide)"
+Description="Keyboard - Inglês (EUA) - Inglês (Colemak-DH amplo)"
 Language=en
 Label="us (colemak_dh_wide)"
 
 [keyboard-us-colemak_dh_ortho]
-Description="Keyboard - Inglês (EUA) - English (Colemak-DH Ortholinear)"
+Description="Keyboard - Inglês (EUA) - Inglês (Colemak-DH Ortolinear)"
 Language=en
 Label="us (colemak_dh_ortho)"
 
@@ -2059,7 +2129,7 @@ Language=en
 Label="us (colemak_dh_iso)"
 
 [keyboard-us-colemak_dh_wide_iso]
-Description="Keyboard - Inglês (EUA) - English (Colemak-DH Wide ISO)"
+Description="Keyboard - Inglês (EUA) - Inglês (Colemak-DH ISO amplo)"
 Language=en
 Label="us (colemak_dh_wide_iso)"
 
@@ -2079,12 +2149,12 @@ Language=en
 Label="us (dvorak-alt-intl)"
 
 [keyboard-us-dvorak-l]
-Description="Keyboard - Inglês (EUA) - Inglês (Dvorak, canhoto)"
+Description="Keyboard - Inglês (EUA) - Inglês (Dvorak, uma mão, esquerda)"
 Language=en
 Label="us (dvorak-l)"
 
 [keyboard-us-dvorak-r]
-Description="Keyboard - Inglês (EUA) - Inglês (Dvorak, destro)"
+Description="Keyboard - Inglês (EUA) - Inglês (Dvorak, uma mão, direita)"
 Language=en
 Label="us (dvorak-r)"
 
@@ -2099,9 +2169,14 @@ Language=en
 Label="us (dvp)"
 
 [keyboard-us-dvorak-mac]
-Description="Keyboard - Inglês (EUA) - Inglês (Dvorak, Macintosh)"
+Description="Keyboard - Inglês (EUA) - Inglês (Dvorak, Macintosh, ANSI)"
 Language=en
 Label="us (dvorak-mac)"
+
+[keyboard-us-dvorak-mac-iso]
+Description="Keyboard - Inglês (EUA) - Inglês (Dvorak, Macintosh, ISO)"
+Language=en
+Label="us (dvorak-mac-iso)"
 
 [keyboard-us-norman]
 Description="Keyboard - Inglês (EUA) - Inglês (Normando)"
@@ -2169,7 +2244,7 @@ Language=crd
 Label="us (crd)"
 
 [keyboard-us-cz_sk_de]
-Description="Keyboard - Inglês (EUA) - Czech, Slovak and German (US)"
+Description="Keyboard - Inglês (EUA) - Tcheco, Eslovaco e Alemão (EUA)"
 Language=en
 Label="us (cz_sk_de)"
 
@@ -2244,7 +2319,7 @@ Language=en
 Label="us (3l-emacs)"
 
 [keyboard-us-workman-p]
-Description="Keyboard - Inglês (EUA) - English (Workman-P)"
+Description="Keyboard - Inglês (EUA) - Inglês (Workman-P)"
 Language=en
 Label=workman-p
 
@@ -2360,52 +2435,52 @@ Label="bd (probhat)"
 
 [keyboard-ph]
 Description="Keyboard - Filipino"
-Language=fil
+Language=en
 Label=ph
 
 [keyboard-ph-qwerty-bay]
 Description="Keyboard - Filipino - Filipino (QWERTY, baybayin)"
-Language=fil
+Language=bik
 Label="ph (qwerty-bay)"
 
 [keyboard-ph-capewell-dvorak]
 Description="Keyboard - Filipino - Filipino (Capewell-Dvorak, Latim)"
-Language=fil
+Language=en
 Label="ph (capewell-dvorak)"
 
 [keyboard-ph-capewell-dvorak-bay]
 Description="Keyboard - Filipino - Filipino (Capewell-Dvorak, Baybayin)"
-Language=fil
+Language=bik
 Label="ph (capewell-dvorak-bay)"
 
 [keyboard-ph-capewell-qwerf2k6]
 Description="Keyboard - Filipino - Filipino (Capewell-QWERF 2006, Latim)"
-Language=fil
+Language=en
 Label="ph (capewell-qwerf2k6)"
 
 [keyboard-ph-capewell-qwerf2k6-bay]
 Description="Keyboard - Filipino - Filipino (Capewell-QWERF 2006, Baybayin)"
-Language=fil
+Language=bik
 Label="ph (capewell-qwerf2k6-bay)"
 
 [keyboard-ph-colemak]
 Description="Keyboard - Filipino - Filipino (Colemak, Latim)"
-Language=fil
+Language=en
 Label="ph (colemak)"
 
 [keyboard-ph-colemak-bay]
 Description="Keyboard - Filipino - Filipino (Colemak, Baybayin)"
-Language=fil
+Language=bik
 Label="ph (colemak-bay)"
 
 [keyboard-ph-dvorak]
 Description="Keyboard - Filipino - Filipino (Dvoral, Latim)"
-Language=fil
+Language=en
 Label="ph (dvorak)"
 
 [keyboard-ph-dvorak-bay]
 Description="Keyboard - Filipino - Filipino (Dvorak, Baybayin)"
-Language=fil
+Language=bik
 Label="ph (dvorak-bay)"
 
 [keyboard-uz]
@@ -2434,7 +2509,7 @@ Language=lt
 Label="lt (us)"
 
 [keyboard-lt-ibm]
-Description="Keyboard - Lituânio - Lithuanian (IBM)"
+Description="Keyboard - Lituânio - Lituano (IBM)"
 Language=lt
 Label="lt (ibm)"
 
@@ -2589,7 +2664,7 @@ Language=fr
 Label="fr (fr-legacy)"
 
 [keyboard-ca-multix]
-Description="Keyboard - Francês (Canadá) - Canadian (CSA)"
+Description="Keyboard - Francês (Canadá) - Canadense (CSA)"
 Language=fr
 Label="ca (multix)"
 
@@ -2729,12 +2804,12 @@ Language=fr
 Label="fr (dvorak)"
 
 [keyboard-fr-ergol]
-Description="Keyboard - Francês - French (Ergo‑L)"
+Description="Keyboard - Francês - Francês (Ergo‑L)"
 Language=fr
 Label="fr (ergol)"
 
 [keyboard-fr-ergol_iso]
-Description="Keyboard - Francês - French (Ergo‑L, ISO variant)"
+Description="Keyboard - Francês - Francês (Ergo‑L, variante ISO)"
 Language=fr
 Label="fr (ergol_iso)"
 
@@ -2749,7 +2824,7 @@ Language=fr
 Label="fr (us)"
 
 [keyboard-fr-bre]
-Description="Keyboard - Francês - Breton (France)"
+Description="Keyboard - Francês - Bretão (França)"
 Language=br
 Label="fr (bre)"
 
@@ -2779,12 +2854,12 @@ Language=fr
 Label="fr (us-azerty)"
 
 [keyboard-eg]
-Description="Keyboard - Arabic (Egypt)"
+Description="Keyboard - Árabe (Egito)"
 Language=ar
 Label=ar
 
 [keyboard-eg-cop]
-Description="Keyboard - Arabic (Egypt) - Cóptico"
+Description="Keyboard - Árabe (Egito) - Cóptico"
 Language=cop
 Label=cop
 
@@ -2820,7 +2895,7 @@ Label="kz (latin)"
 
 [keyboard-kz-ruskaz]
 Description="Keyboard - Cazaque - Russo (Cazaquistão, com cazaque)"
-Language=ru
+Language=kk
 Label="ru (ruskaz)"
 
 [keyboard-ch]
@@ -2909,7 +2984,7 @@ Language=tr
 Label="tr (f)"
 
 [keyboard-tr-e]
-Description="Keyboard - Turco - Turkish (E)"
+Description="Keyboard - Turco - Turco (E)"
 Language=tr
 Label="tr (e)"
 
@@ -2944,7 +3019,7 @@ Language=tr
 Label="tr (sun_type6)"
 
 [keyboard-tr-us]
-Description="Keyboard - Turco - Turkish (i and ı swapped)"
+Description="Keyboard - Turco - Turco (i e ı trocados)"
 Language=tr
 Label="tr (us)"
 
@@ -2974,7 +3049,7 @@ Language=he
 Label=he
 
 [keyboard-il-si2]
-Description="Keyboard - Hebraico - Hebrew (SI-1452-2)"
+Description="Keyboard - Hebraico - Hebraico (SI-1452-2)"
 Language=he
 Label="il (si2)"
 
@@ -3143,6 +3218,11 @@ Description="Keyboard - Alemão - Alemão (Neo, QWERTY)"
 Language=de
 Label="de (neo_qwerty)"
 
+[keyboard-de-noted]
+Description="Keyboard - Alemão - Alemão (anotado)"
+Language=de
+Label="de (noted)"
+
 [keyboard-de-ru-recom]
 Description="Keyboard - Alemão - Russo (Alemanha, recomendado)"
 Language=ru
@@ -3159,12 +3239,12 @@ Language=id
 Label=id
 
 [keyboard-id-melayu-phonetic]
-Description="Keyboard - Indonésio (Latim) - Indonesian (Arab Melayu, phonetic)"
+Description="Keyboard - Indonésio (Latim) - Indonésio (Arab Melayu, fonético)"
 Language=id
 Label="id (melayu-phonetic)"
 
 [keyboard-id-melayu-phoneticx]
-Description="Keyboard - Indonésio (Latim) - Indonesian (Arab Melayu, extended phonetic)"
+Description="Keyboard - Indonésio (Latim) - Indonésio (Arab Melayu, fonético estendido)"
 Language=id
 Label="id (melayu-phoneticx)"
 
@@ -3174,8 +3254,8 @@ Language=id
 Label="id (pegon-phonetic)"
 
 [keyboard-id-javanese]
-Description="Keyboard - Indonésio (Latim) - Javanese"
-Language=jax
+Description="Keyboard - Indonésio (Latim) - Javanês"
+Language=id
 Label="id (javanese)"
 
 [keyboard-sn]
@@ -3192,6 +3272,11 @@ Label=az
 Description="Keyboard - Azerbaijano - Azeri (Cirílico)"
 Language=az
 Label="az (cyrillic)"
+
+[keyboard-az-standard]
+Description="Keyboard - Azerbaijano - Azerbaijani (padrão)"
+Language=az
+Label="az (standard)"
 
 [keyboard-kh]
 Description="Keyboard - Cambojano (Camboja)"
@@ -3304,17 +3389,17 @@ Language=hu
 Label="oldhun(lig) (oldhunlig)"
 
 [keyboard-hu-oldhun_sk_sh]
-Description="Keyboard - Húngaro - Old Hungarian (Carpathian Highlands, S as Sh)"
+Description="Keyboard - Húngaro - Húngaro antigo (Altas Terras dos Cárpatos, S como Sh)"
 Language=hu
 Label="oldhun(SK,Sh) (oldhun_sk_sh)"
 
 [keyboard-hu-oldhun_sk_sz]
-Description="Keyboard - Húngaro - Old Hungarian (Carpathian Highlands, S as Sz)"
+Description="Keyboard - Húngaro - Húngaro antigo (Altas Terras dos Cárpatos, S como Sz)"
 Language=hu
 Label="oldhun(SK,Sz) (oldhun_sk_sz)"
 
 [keyboard-hu-us]
-Description="Keyboard - Húngaro - Hungarian (US)"
+Description="Keyboard - Húngaro - Húngaro (EUA)"
 Language=hu
 Label=us
 
@@ -3364,7 +3449,7 @@ Language=hi
 Label=in
 
 [keyboard-in-asm-kagapa]
-Description="Keyboard - Indiano - Assamese (KaGaPa, phonetic)"
+Description="Keyboard - Indiano - Assamês (KaGaPa, fonético)"
 Language=as
 Label="as (asm-kagapa)"
 
@@ -3389,7 +3474,7 @@ Language=bn
 Label="in (ben_bornona)"
 
 [keyboard-in-ben-kagapa]
-Description="Keyboard - Indiano - Bangla (India, KaGaPa, phonetic)"
+Description="Keyboard - Indiano - Bangla (Índia, KaGaPa, fonético)"
 Language=bn
 Label="in (ben-kagapa)"
 
@@ -3414,7 +3499,7 @@ Language=gu
 Label="gu (guj)"
 
 [keyboard-in-guj-kagapa]
-Description="Keyboard - Indiano - Gujarati (KaGaPa, phonetic)"
+Description="Keyboard - Indiano - Gujarati (KaGaPa, fonético)"
 Language=gu
 Label="gu (guj-kagapa)"
 
@@ -3459,9 +3544,14 @@ Language=ml
 Label="ml (mal_enhanced)"
 
 [keyboard-in-mal_poorna]
-Description="Keyboard - Indiano - Malayalam (Poorna, extended InScript)"
+Description="Keyboard - Indiano - Malaiala (Poorna, InScript estendido)"
 Language=ml
 Label="ml (mal_poorna)"
+
+[keyboard-in-mara]
+Description="Keyboard - Indiano - Mara"
+Language=mrh
+Label="mrh (mara)"
 
 [keyboard-in-mni]
 Description="Keyboard - Indiano - Manipuri (Meitei)"
@@ -3534,12 +3624,12 @@ Language=ta
 Label="ta (tamilnet_TSCII)"
 
 [keyboard-in-tam]
-Description="Keyboard - Indiano - Tamil (InScript, with Arabic numerals)"
+Description="Keyboard - Indiano - Tâmil (InScript, com numerais Arábicos)"
 Language=ta
 Label="ta (tam)"
 
 [keyboard-in-tam_tamilnumbers]
-Description="Keyboard - Indiano - Tamil (InScript, with Tamil numerals)"
+Description="Keyboard - Indiano - Tâmil (InScript, com numerais Tâmil)"
 Language=ta
 Label="ta (tam_tamilnumbers)"
 
@@ -3579,7 +3669,7 @@ Language=en
 Label="in (iipa)"
 
 [keyboard-in-modi-kagapa]
-Description="Keyboard - Indiano - Modi (KaGaPa, phonetic)"
+Description="Keyboard - Indiano - Modi (KaGaPa, fonético)"
 Language=mr
 Label="mr (modi-kagapa)"
 
@@ -3644,12 +3734,12 @@ Language=it
 Label="it (sun_type6)"
 
 [keyboard-it-lld]
-Description="Keyboard - Italiano - Ladin (Italian keyboard)"
+Description="Keyboard - Italiano - Ladino (Teclado Italiano)"
 Language=it
 Label="it_lld (lld)"
 
 [keyboard-it-lldde]
-Description="Keyboard - Italiano - Ladin (German keyboard)"
+Description="Keyboard - Italiano - Ladino (Teclado Alemão)"
 Language=de
 Label="de_lld (lldde)"
 
@@ -3667,11 +3757,6 @@ Label=ja
 Description="Keyboard - Japonês - Japonês (Kana)"
 Language=ja
 Label="jp (kana)"
-
-[keyboard-jp-kana86]
-Description="Keyboard - Japonês - Japonês (Kana 86)"
-Language=ja
-Label="jp (kana86)"
 
 [keyboard-jp-OADG109A]
 Description="Keyboard - Japonês - Japonês (OADG 109A)"

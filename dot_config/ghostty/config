@@ -1,6 +1,3 @@
-window-decoration = server
-font-family = Unifont
-font-family-bold = Unifont
-font-size = 13
-theme = wallust.conf
-background-opacity = 0.8
+background-opacity = 1.0
+background-blur = false
+gtk-single-instance = false
